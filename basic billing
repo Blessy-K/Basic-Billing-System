@@ -1,0 +1,87 @@
+THIS IS THE BASIC BILLING SYSTEM
+
+
+import java.util.Scanner;
+public class bm {
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Hey! Welcome to ACE restaraunt \n Please enter your name :");
+        String name = sc.nextLine();
+        System.out.println("Hey "+name+", what do you like to have.\n 1.Veg pulo - 40rs \n 2.Curd rice - 35rs \n 3.Chicken curry - 120rs \n 4.Chicken biryani - 150rs \n 5. Double ka meeta - 25rs");
+        System.out.println("Select from the menu :");
+        int n= sc.nextInt();
+        System.out.println("Enter yur quantity: ");
+        int q= sc.nextInt();
+        switch(n)
+        {
+            case 1:
+            int amount = 40*q;
+            System.out.println("you have selected veg pulo,pay "+amount+"rs"); 
+            int a = sc.nextInt();
+            if(a==amount)
+            {
+                System.out.println("Order Placed ");
+            }
+            else
+            {
+                System.out.println("Invalid amount, retry ");
+            }
+            break;
+            case 2:
+            amount = 35*q;
+            System.out.println("you have selected Curd rice ,pay "+amount+"rs"); 
+            a = sc.nextInt();
+            if(a==amount)
+            {
+                System.out.println("Order Placed ");
+            }
+            else
+            {
+                System.out.println("Invalid amount, retry ");
+            }
+            break;
+            case 3:
+            amount = 120*q;
+            System.out.println("you have selected chicken curry,pay "+amount+"rs"); 
+            a = sc.nextInt();
+            if(a==amount)
+            {
+                System.out.println("Order Placed ");
+            }
+            else
+            {
+                System.out.println("Invalid amount, retry ");
+            }
+            break;
+            case 4:
+            amount = 150*q;
+            System.out.println("you have selected Chicken Biryani,pay "+amount+"rs"); 
+            a = sc.nextInt();
+            if(a==amount)
+            {
+                System.out.println("Order Placed ");
+            }
+            else
+            {
+                System.out.println("Invalid amount, retry ");
+            }
+            break;
+            case 5:
+            amount = 25*q;
+            System.out.println("you have selected Double ka meeta ,pay "+amount+"rs"); 
+            a = sc.nextInt();
+            if(a==amount)
+            {
+                System.out.println("Order Placed ");
+            }
+            else
+            {
+                System.out.println("Invalid amount, retry ");
+            }
+            break;
+            default:
+            System.out.println("Enter Order");
+        }
+    }
+}
